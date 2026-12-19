@@ -25,7 +25,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://bugs.gnucash.org/"
 "enter_bug.cgi?product=GnuCash&component=Translations\n"
 "POT-Creation-Date: 2026-12-13 09:49-0800\n"
-"PO-Revision-Date: 2026-12-19 13:51+0000\n"
+"PO-Revision-Date: 2026-12-19 15:51+0000\n"
 "Last-Translator: YOSHINO Yoshihito "
 "<yyoshino@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/gnucash/gnucash/"
@@ -7687,8 +7687,6 @@ msgid ""
 msgstr "表示する請求書項目の最小数です。"
 
 #: gnucash/gnome-utils/gnc-main-window.cpp:5490
-#, fuzzy
-#| msgid "(user modifiable)"
 msgid "(User modifiable)"
 msgstr "(ユーザーによる変更可能)"
 
@@ -11737,28 +11735,6 @@ msgid "Match Import and GnuCash accounts"
 msgstr "インポートデータと GnuCash の勘定科目の対応付け"
 
 #: gnucash/gtkbuilder/assistant-csv-trans-import.glade:1095
-#, fuzzy
-#| msgid ""
-#| "If you click \"Next\" Gnucash will perform a number of checks.\n"
-#| "\n"
-#| "If one of those <i>checks fails</i> you'll be automatically redirected to "
-#| "the preview page to try and correct.\n"
-#| "\n"
-#| "On the following page you will be able to associate each transaction to a "
-#| "category.\n"
-#| "\n"
-#| "If this is your <i>initial import into a new file</i>, you will first see "
-#| "a dialog for setting book options, since these can affect how imported "
-#| "data are converted to GnuCash transactions. If this is an existing file, "
-#| "the dialog will not be shown.\n"
-#| "\n"
-#| "If this is the <i>first time importing</i>, you will find that all lines "
-#| "may need to be associated. On subsequent imports, the importer will try "
-#| "to associate the transactions based on previous imports.\n"
-#| "\n"
-#| "The confidence of a correct association is displayed as a colored bar.\n"
-#| "\n"
-#| "More information can be displayed by using the help button."
 msgid ""
 "If you click \"Next\" Gnucash will perform a number of checks.\n"
 "\n"
@@ -11781,19 +11757,19 @@ msgid ""
 "\n"
 "More information can be displayed by using the help button."
 msgstr ""
-"\"進む\" をクリックすると Gnucash はさまざまなチェックを行います。\n"
+"\"次へ\" をクリックすると Gnucash はさまざまなチェックを行います。\n"
 "\n"
-"もし一つでもその<i>チェックが失敗</i>した場合は自動的にプレビューページに戻さ"
+"もし一つでもその \"チェックが失敗\" した場合は自動的にプレビューページに戻さ"
 "れ、修正することができます。\n"
 "\n"
 "次のページで、各取引をカテゴリーに関連付けることができます。\n"
 "\n"
-"これが<i>新規作成中のファイルへの初回インポート</i>であれば、先に帳簿オプショ"
-"ン設定ダイアログが表示されます。この設定によってインポートされたデータを "
-"GnuCash の取引にどう変換するかが影響を受けるためです。既存のファイルへのイン"
-"ポート中であればこのダイアログは表示されません。\n"
+"これが \"新規作成中のファイルへの初回インポート\" であれば、先に帳簿"
+"オプション設定ダイアログが表示されます。この設定によってインポートされた"
+"データを GnuCash の取引にどう変換するかが影響を受けるためです。既存のファイル"
+"へのインポート中であればこのダイアログは表示されません。\n"
 "\n"
-"今回が<i>初めてのインポート</i>であれば、すべての行を関連付けする必要があるで"
+"今回が \"初めてのインポート\" であれば、すべての行を関連付けする必要があるで"
 "しょう。その後のインポートでは、このインポート機能は前回のインポート結果に基"
 "づいて取引を関連付けするよう試みます。\n"
 "\n"
@@ -11870,15 +11846,11 @@ msgid "Accounts in %s"
 msgstr "%s 内の勘定科目"
 
 #: gnucash/gtkbuilder/assistant-hierarchy.glade:476
-#, fuzzy
-#| msgid ""
-#| "If not satisfied with the available templates, please read the wiki page "
-#| "linked below and share your new or improved template."
 msgid ""
 "If not satisfied with the available templates, please read the Wiki page "
 "linked below and share your new or improved template."
 msgstr ""
-"利用可能なテンプレートで満足できないときは、下のリンクの wiki ページを読んで"
+"利用可能なテンプレートで満足できないときは、下のリンクの Wiki ページを読んで"
 "新規のもしくは改良したテンプレートを共有してください。"
 
 #: gnucash/gtkbuilder/assistant-hierarchy.glade:489
@@ -13302,10 +13274,8 @@ msgstr "フィルター…"
 
 #: gnucash/gtkbuilder/dialog-account.glade:912
 #: gnucash/gtkbuilder/gnc-plugin-page-register.glade:555
-#, fuzzy
-#| msgid "Clear All"
 msgid "Clear _All"
-msgstr "選択解除"
+msgstr "すべて選択解除(_A)"
 
 #: gnucash/gtkbuilder/dialog-account.glade:928
 msgid "_Default"
@@ -14984,19 +14954,14 @@ msgid "Display Welcome Dialog Again?"
 msgstr "文書リンクを表示するかどうかを指定します。"
 
 #: gnucash/gtkbuilder/dialog-new-user.glade:104
-#, fuzzy
-#| msgid ""
-#| "If you press the <i>Yes</i> button, the <i>Welcome to GnuCash</i> dialog "
-#| "will be displayed again next time you start GnuCash. If you press the "
-#| "<i>No</i> button, it will not be displayed again."
 msgid ""
 "If you press the \"Yes\" button, the \"Welcome to GnuCash\" dialog will be "
 "displayed again next time you start GnuCash. If you press the \"No\" button, "
 "it will not be displayed again."
 msgstr ""
-"<i>はい</i>のボタンを押すと、次回 GnuCash を起動したときも <i>GnuCash へよう"
-"こそ</i>のダイアログが表示されます。<i>いいえ</i>のボタンを押すと次回以降表示"
-"されなくなります。"
+"\"はい\" のボタンを押すと、次回 GnuCash を起動したときも \"GnuCash へようこ"
+"そ\" のダイアログが表示されます。\"いいえ\" のボタンを押すと次回以降表示され"
+"なくなります。"
 
 #: gnucash/gtkbuilder/dialog-new-user.glade:213
 #, fuzzy
@@ -15005,21 +14970,16 @@ msgid "Welcome to GnuCash!"
 msgstr "GnuCash へようこそ"
 
 #: gnucash/gtkbuilder/dialog-new-user.glade:236
-#, fuzzy
-#| msgid ""
-#| "There are some predefined actions available that most new users prefer to "
-#| "get started with GnuCash. Select one of these actions from below and "
-#| "click the <i>OK</i> button or press the <i>Cancel</i> button if you don't "
-#| "want to perform any of them."
 msgid ""
 "There are some predefined actions available that most new users prefer to "
 "get started with GnuCash. Select one of these actions from below and click "
 "the \"OK\" button or press the \"Cancel\" button if you don't want to "
 "perform any of them."
 msgstr ""
-"ほとんどの新規ユーザーが GnuCash を使い始めるときに実行したいと思われるアク"
-"ションをいくつか用意しました。以下からアクションを一つ選んで <i>OK</i> ボタン"
-"を押すか、どれも実行したくなければ<i>キャンセル</i>ボタンを押してください。"
+"ほとんどの新規ユーザーが GnuCash を使い始めるときに実行したいと思われる"
+"アクションをいくつか用意しました。以下からアクションを一つ選んで \"OK\" "
+"ボタンを押すか、どれも実行したくなければ \"キャンセル\" ボタンを押してくださ"
+"い。"
 
 #: gnucash/gtkbuilder/dialog-new-user.glade:250
 msgid "C_reate a new set of accounts"
@@ -16256,10 +16216,8 @@ msgstr "価格エディター"
 
 #: gnucash/gtkbuilder/dialog-price.glade:139
 #: gnucash/gtkbuilder/dialog-price.glade:814
-#, fuzzy
-#| msgid "Namespace"
 msgid "_Namespace"
-msgstr "名前空間"
+msgstr "名前空間(_N)"
 
 #: gnucash/gtkbuilder/dialog-price.glade:196
 msgid "S_ource"
@@ -16367,10 +16325,8 @@ msgid "If activated, include manually entered prices."
 msgstr "指定すると、手で入力した価格を対象に含めます。"
 
 #: gnucash/gtkbuilder/dialog-price.glade:736
-#, fuzzy
-#| msgid "_Added by the application"
 msgid "Added _by the application"
-msgstr "アプリケーションによって追加されたもの(_A)"
+msgstr "アプリケーションによって追加されたもの(_B)"
 
 #: gnucash/gtkbuilder/dialog-price.glade:740
 msgid ""
@@ -18970,17 +18926,12 @@ msgid ""
 msgstr "インターネットバンキングのジョブは実行中です。本当に取り消しますか?"
 
 #: gnucash/import-export/aqb/gnc-plugin-aqbanking.ui:6
-#, fuzzy
-#| msgid "Import using AQBanking"
 msgid "Import using AqBanking"
-msgstr "AQBanking を使ってインポート"
+msgstr "AqBanking を使ってインポート"
 
 #: gnucash/import-export/aqb/gnc-plugin-aqbanking.ui:8
-#, fuzzy
-#| msgid "Import into GnuCash any file format supported by AQBanking"
 msgid "Import into GnuCash any file format supported by AqBanking"
-msgstr ""
-"AQBanking のサポートするあらゆるファイル書式を GnuCash にインポートします。"
+msgstr "AqBanking のサポートするあらゆるファイル書式を GnuCash にインポートします。"
 
 #: gnucash/import-export/aqb/gnc-plugin-aqbanking.ui:14
 msgid "_Online Actions"
@@ -19318,10 +19269,8 @@ msgid "Accu-splits"
 msgstr "スプリット累計"
 
 #: gnucash/import-export/bi-import/dialog-bi-import-gui.c:194
-#, fuzzy
-#| msgid "Import Bills or Invoices from csv"
 msgid "Import Bills or Invoices from CSV"
-msgstr "得意先または仕入先請求書を csv からインポート"
+msgstr "得意先または仕入先請求書を CSV からインポート"
 
 #: gnucash/import-export/bi-import/dialog-bi-import-gui.c:222
 #, c-format
@@ -20175,10 +20124,8 @@ msgid "Shipping Email"
 msgstr "納品先 Eメール"
 
 #: gnucash/import-export/customer-import/dialog-customer-import-gui.c:172
-#, fuzzy
-#| msgid "Import Customers from csv"
 msgid "Import Customers from CSV"
-msgstr "得意先を csv からインポート"
+msgstr "得意先を CSV からインポート"
 
 #: gnucash/import-export/customer-import/dialog-customer-import-gui.c:188
 msgid "customers"
